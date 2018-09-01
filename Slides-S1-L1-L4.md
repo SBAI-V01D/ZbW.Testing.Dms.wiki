@@ -1,1 +1,0 @@
-[Open](https://github.com/n1ku/ZbW.Testing.Dms/blob/master/docs/slides/1_Software-Testing_Lektionen1_4.pdf)
